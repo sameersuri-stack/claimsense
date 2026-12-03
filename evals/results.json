@@ -10,7 +10,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 34.6,
+    "latency_s": 34.4,
     "error": null
   },
   {
@@ -24,7 +24,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 33.5,
+    "latency_s": 27.6,
     "error": null
   },
   {
@@ -38,7 +38,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 32.3,
+    "latency_s": 34.6,
     "error": null
   },
   {
@@ -52,7 +52,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 50.9,
+    "latency_s": 36.9,
     "error": null
   },
   {
@@ -66,7 +66,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 29.8,
+    "latency_s": 52.7,
     "error": null
   },
   {
@@ -80,7 +80,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 39.7,
+    "latency_s": 29.6,
     "error": null
   },
   {
@@ -94,7 +94,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 24.5,
+    "latency_s": 18.4,
     "error": null
   },
   {
@@ -108,7 +108,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 16.7,
+    "latency_s": 31.9,
     "error": null
   },
   {
@@ -122,7 +122,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 23.5,
+    "latency_s": 25.5,
     "error": null
   },
   {
@@ -136,7 +136,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 25.9,
+    "latency_s": 14.5,
     "error": null
   },
   {
@@ -150,7 +150,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 32.5,
+    "latency_s": 27.2,
     "error": null
   },
   {
@@ -164,7 +164,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 31.6,
+    "latency_s": 20.0,
     "error": null
   },
   {
@@ -178,7 +178,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 35.4,
+    "latency_s": 32.6,
     "error": null
   },
   {
@@ -192,7 +192,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 35.8,
+    "latency_s": 35.1,
     "error": null
   },
   {
@@ -206,7 +206,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 26.0,
+    "latency_s": 18.0,
     "error": null
   },
   {
@@ -220,7 +220,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 26.8,
+    "latency_s": 39.7,
     "error": null
   },
   {
@@ -234,7 +234,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 41.5,
+    "latency_s": 56.6,
     "error": null
   },
   {
@@ -248,7 +248,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 27.8,
+    "latency_s": 47.8,
     "error": null
   },
   {
@@ -262,7 +262,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 37.8,
+    "latency_s": 72.2,
     "error": null
   },
   {
@@ -276,7 +276,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 32.7,
+    "latency_s": 26.2,
     "error": null
   },
   {
@@ -290,7 +290,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 29.9,
+    "latency_s": 37.5,
     "error": null
   },
   {
@@ -304,7 +304,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 29.3,
+    "latency_s": 36.3,
     "error": null
   },
   {
@@ -318,7 +318,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 17.6,
+    "latency_s": 36.5,
     "error": null
   },
   {
@@ -332,7 +332,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 30.9,
+    "latency_s": 30.1,
     "error": null
   },
   {
@@ -346,7 +346,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 17.8,
+    "latency_s": 44.7,
     "error": null
   },
   {
@@ -360,7 +360,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 18.1,
+    "latency_s": 25.7,
     "error": null
   },
   {
@@ -374,7 +374,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 30.0,
+    "latency_s": 23.9,
     "error": null
   },
   {
@@ -388,7 +388,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 27.8,
+    "latency_s": 39.0,
     "error": null
   },
   {
@@ -402,7 +402,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 43.3,
+    "latency_s": 24.6,
     "error": null
   },
   {
@@ -416,7 +416,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 34.6,
+    "latency_s": 24.8,
     "error": null
   },
   {
@@ -430,7 +430,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 16.4,
+    "latency_s": 23.1,
     "error": null
   },
   {
@@ -444,7 +444,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 26.8,
+    "latency_s": 32.5,
     "error": null
   },
   {
@@ -458,7 +458,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 21.5,
+    "latency_s": 52.3,
     "error": null
   },
   {
@@ -486,7 +486,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 24.2,
+    "latency_s": 47.9,
     "error": null
   },
   {
@@ -500,7 +500,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 28.0,
+    "latency_s": 27.8,
     "error": null
   },
   {
@@ -514,7 +514,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 38.5,
+    "latency_s": 39.8,
     "error": null
   },
   {
@@ -528,7 +528,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 42.0,
+    "latency_s": 25.8,
     "error": null
   },
   {
@@ -542,7 +542,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 17.9,
+    "latency_s": 23.8,
     "error": null
   },
   {
@@ -556,7 +556,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 22.8,
+    "latency_s": 20.0,
     "error": null
   },
   {
@@ -570,7 +570,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 12.6,
+    "latency_s": 14.8,
     "error": null
   },
   {
@@ -584,7 +584,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 31.7,
+    "latency_s": 15.2,
     "error": null
   },
   {
@@ -598,7 +598,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 40.5,
+    "latency_s": 17.0,
     "error": null
   },
   {
@@ -612,7 +612,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 40.1,
+    "latency_s": 35.4,
     "error": null
   },
   {
@@ -626,7 +626,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 32.6,
+    "latency_s": 27.8,
     "error": null
   },
   {
@@ -640,7 +640,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 27.1,
+    "latency_s": 21.7,
     "error": null
   },
   {
@@ -654,7 +654,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 20.8,
+    "latency_s": 43.7,
     "error": null
   },
   {
@@ -668,7 +668,7 @@
     "decision_ok": true,
     "cite_hit": true,
     "cite_exact": true,
-    "latency_s": 26.2,
+    "latency_s": 33.9,
     "error": null
   }
 ]

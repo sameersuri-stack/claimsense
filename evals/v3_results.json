@@ -1,0 +1,674 @@
+[
+  {
+    "id": "G-001",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "AUTO-1.1",
+    "citations": [
+      "AUTO-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 34.4,
+    "error": null
+  },
+  {
+    "id": "G-002",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "AUTO-1.1",
+    "citations": [
+      "AUTO-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 27.6,
+    "error": null
+  },
+  {
+    "id": "G-003",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "AUTO-1.1",
+    "citations": [
+      "AUTO-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 34.6,
+    "error": null
+  },
+  {
+    "id": "G-004",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "AUTO-1.1",
+    "citations": [
+      "AUTO-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 36.9,
+    "error": null
+  },
+  {
+    "id": "G-005",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "AUTO-1.1",
+    "citations": [
+      "AUTO-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 52.7,
+    "error": null
+  },
+  {
+    "id": "G-006",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "AUTO-1.1",
+    "citations": [
+      "AUTO-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 29.6,
+    "error": null
+  },
+  {
+    "id": "G-007",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "AUTO-2.1",
+    "citations": [
+      "AUTO-2.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 18.4,
+    "error": null
+  },
+  {
+    "id": "G-008",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "AUTO-2.2",
+    "citations": [
+      "AUTO-2.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 31.9,
+    "error": null
+  },
+  {
+    "id": "G-009",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "AUTO-2.3",
+    "citations": [
+      "AUTO-2.3"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 25.5,
+    "error": null
+  },
+  {
+    "id": "G-010",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "AUTO-3.1",
+    "citations": [
+      "AUTO-3.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 14.5,
+    "error": null
+  },
+  {
+    "id": "G-011",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "AUTO-3.1",
+    "citations": [
+      "AUTO-3.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 27.2,
+    "error": null
+  },
+  {
+    "id": "G-012",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "AUTO-3.2",
+    "citations": [
+      "AUTO-3.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 20.0,
+    "error": null
+  },
+  {
+    "id": "G-013",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "AUTO-3.2",
+    "citations": [
+      "AUTO-3.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 32.6,
+    "error": null
+  },
+  {
+    "id": "G-014",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "AUTO-3.2",
+    "citations": [
+      "AUTO-3.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 35.1,
+    "error": null
+  },
+  {
+    "id": "G-015",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "AUTO-4.1",
+    "citations": [
+      "AUTO-4.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 18.0,
+    "error": null
+  },
+  {
+    "id": "G-016",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "AUTO-4.1",
+    "citations": [
+      "AUTO-4.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 39.7,
+    "error": null
+  },
+  {
+    "id": "G-017",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "HLT-1.1",
+    "citations": [
+      "HLT-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 56.6,
+    "error": null
+  },
+  {
+    "id": "G-018",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "HLT-1.1",
+    "citations": [
+      "HLT-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 47.8,
+    "error": null
+  },
+  {
+    "id": "G-019",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "HLT-1.1",
+    "citations": [
+      "HLT-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 72.2,
+    "error": null
+  },
+  {
+    "id": "G-020",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "HLT-1.1",
+    "citations": [
+      "HLT-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 26.2,
+    "error": null
+  },
+  {
+    "id": "G-021",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "HLT-1.1",
+    "citations": [
+      "HLT-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 37.5,
+    "error": null
+  },
+  {
+    "id": "G-022",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "HLT-1.1",
+    "citations": [
+      "HLT-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 36.3,
+    "error": null
+  },
+  {
+    "id": "G-023",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "HLT-2.1",
+    "citations": [
+      "HLT-2.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 36.5,
+    "error": null
+  },
+  {
+    "id": "G-024",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "HLT-2.2",
+    "citations": [
+      "HLT-2.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 30.1,
+    "error": null
+  },
+  {
+    "id": "G-025",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "HLT-2.3",
+    "citations": [
+      "HLT-2.3"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 44.7,
+    "error": null
+  },
+  {
+    "id": "G-026",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "HLT-3.1",
+    "citations": [
+      "HLT-3.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 25.7,
+    "error": null
+  },
+  {
+    "id": "G-027",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "HLT-3.1",
+    "citations": [
+      "HLT-3.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 23.9,
+    "error": null
+  },
+  {
+    "id": "G-028",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "HLT-3.2",
+    "citations": [
+      "HLT-3.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 39.0,
+    "error": null
+  },
+  {
+    "id": "G-029",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "HLT-3.2",
+    "citations": [
+      "HLT-3.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 24.6,
+    "error": null
+  },
+  {
+    "id": "G-030",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "HLT-3.2",
+    "citations": [
+      "HLT-3.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 24.8,
+    "error": null
+  },
+  {
+    "id": "G-031",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "HLT-4.1",
+    "citations": [
+      "HLT-4.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 23.1,
+    "error": null
+  },
+  {
+    "id": "G-032",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "HLT-4.1",
+    "citations": [
+      "HLT-4.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 32.5,
+    "error": null
+  },
+  {
+    "id": "G-033",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "PRP-1.1",
+    "citations": [
+      "PRP-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 52.3,
+    "error": null
+  },
+  {
+    "id": "G-034",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "PRP-1.1",
+    "citations": [
+      "PRP-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 30.6,
+    "error": null
+  },
+  {
+    "id": "G-035",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "PRP-1.1",
+    "citations": [
+      "PRP-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 47.9,
+    "error": null
+  },
+  {
+    "id": "G-036",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "PRP-1.1",
+    "citations": [
+      "PRP-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 27.8,
+    "error": null
+  },
+  {
+    "id": "G-037",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "PRP-1.1",
+    "citations": [
+      "PRP-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 39.8,
+    "error": null
+  },
+  {
+    "id": "G-038",
+    "expected": "approve",
+    "got": "approve",
+    "expected_clause": "PRP-1.1",
+    "citations": [
+      "PRP-1.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 25.8,
+    "error": null
+  },
+  {
+    "id": "G-039",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "PRP-2.1",
+    "citations": [
+      "PRP-2.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 23.8,
+    "error": null
+  },
+  {
+    "id": "G-040",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "PRP-2.2",
+    "citations": [
+      "PRP-2.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 20.0,
+    "error": null
+  },
+  {
+    "id": "G-041",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "PRP-2.2",
+    "citations": [
+      "PRP-2.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 14.8,
+    "error": null
+  },
+  {
+    "id": "G-042",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "PRP-3.1",
+    "citations": [
+      "PRP-3.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 15.2,
+    "error": null
+  },
+  {
+    "id": "G-043",
+    "expected": "reject",
+    "got": "reject",
+    "expected_clause": "PRP-3.1",
+    "citations": [
+      "PRP-3.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 17.0,
+    "error": null
+  },
+  {
+    "id": "G-044",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "PRP-3.2",
+    "citations": [
+      "PRP-3.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 35.4,
+    "error": null
+  },
+  {
+    "id": "G-045",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "PRP-3.2",
+    "citations": [
+      "PRP-3.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 27.8,
+    "error": null
+  },
+  {
+    "id": "G-046",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "PRP-3.2",
+    "citations": [
+      "PRP-3.2"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 21.7,
+    "error": null
+  },
+  {
+    "id": "G-047",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "PRP-4.1",
+    "citations": [
+      "PRP-4.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 43.7,
+    "error": null
+  },
+  {
+    "id": "G-048",
+    "expected": "escalate",
+    "got": "escalate",
+    "expected_clause": "PRP-4.1",
+    "citations": [
+      "PRP-4.1"
+    ],
+    "decision_ok": true,
+    "cite_hit": true,
+    "cite_exact": true,
+    "latency_s": 33.9,
+    "error": null
+  }
+]
