@@ -1,8 +1,9 @@
 import re
 from typing import TypedDict
 from langgraph.graph import StateGraph, START, END
+from langgraph.types import interrupt
 from app.llm import get_llm
-from app.schemas.claim import Claim, ClaimDecision
+from app.schemas.claim import Claim, ClaimDecision, Decision
 from app.structured import structured_call
 from app.tools.policy_search import PolicyIndex
 
@@ -21,6 +22,7 @@ class ClaimState(TypedDict, total=False):
     claim: Claim
     clauses: list
     decision: ClaimDecision
+    reviewed_by_human: bool
 
 
 def extract_node(state: ClaimState):
@@ -28,7 +30,7 @@ def extract_node(state: ClaimState):
         "Extract the insurance claim details from this text. Dates must be "
         "YYYY-MM-DD. incident_date is when the incident happened; report_date "
         "is when it was reported to the insurer. amount_claimed must be a plain "
-        "number only, with no currency text and commas.\n\n" + state["raw_text"]
+        "number only, with no currency text or commas.\n\n" + state["raw_text"]
     )
     return {"claim": structured_call(get_llm(), Claim, prompt)}
 
@@ -76,7 +78,22 @@ def decide_node(state: ClaimState):
     return {"decision": decision}
 
 
-def build_graph():
+def review_node(state: ClaimState):
+    d = state["decision"]
+    if d.decision != Decision.ESCALATE:
+        return {}
+    answer = interrupt({
+        "claim_id": d.claim_id,
+        "ai_reasoning": d.reasoning,
+        "citations": d.policy_citations,
+        "question": "Adjuster: approve or reject?",
+    })
+    d.decision = Decision(answer["action"])
+    d.reasoning += f" [Human review: {answer.get('note', '')}]"
+    return {"decision": d, "reviewed_by_human": True}
+
+
+def build_graph(review=False, checkpointer=None):
     g = StateGraph(ClaimState)
     g.add_node("extract", extract_node)
     g.add_node("retrieve", retrieve_node)
@@ -84,5 +101,10 @@ def build_graph():
     g.add_edge(START, "extract")
     g.add_edge("extract", "retrieve")
     g.add_edge("retrieve", "decide")
-    g.add_edge("decide", END)
-    return g.compile()
+    if review:
+        g.add_node("review", review_node)
+        g.add_edge("decide", "review")
+        g.add_edge("review", END)
+    else:
+        g.add_edge("decide", END)
+    return g.compile(checkpointer=checkpointer)
