@@ -15,6 +15,7 @@ class Claim(BaseModel):
     claimant_name: str
     claim_type: ClaimType
     incident_date: date
+    report_date: date
     amount_claimed: float = Field(gt=0)
     description: str
 

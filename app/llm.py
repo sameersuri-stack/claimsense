@@ -10,4 +10,4 @@ STRONG_MODEL = os.getenv("NIM_MODEL_STRONG", "nvidia/nemotron-3-ultra-550b-a55b"
 
 def get_llm(strong: bool = False, temperature: float = 0.0):
     model = STRONG_MODEL if strong else FAST_MODEL
-    return ChatNVIDIA(model=model, temperature=temperature)
+    return ChatNVIDIA(model=model, temperature=temperature, max_tokens=4096)

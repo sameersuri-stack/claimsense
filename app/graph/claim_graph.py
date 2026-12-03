@@ -1,32 +1,77 @@
+import re
 from typing import TypedDict
 from langgraph.graph import StateGraph, START, END
 from app.llm import get_llm
 from app.schemas.claim import Claim, ClaimDecision
+from app.structured import structured_call
+from app.tools.policy_search import PolicyIndex
+
+_index = None
+
+
+def get_index():
+    global _index
+    if _index is None:
+        _index = PolicyIndex()
+    return _index
 
 
 class ClaimState(TypedDict, total=False):
     raw_text: str
     claim: Claim
+    clauses: list
     decision: ClaimDecision
 
 
 def extract_node(state: ClaimState):
-    llm = get_llm().with_structured_output(Claim)
-    claim = llm.invoke(
-        "Extract the insurance claim details from this text. "
-        "Dates must be YYYY-MM-DD.\n\n" + state["raw_text"]
+    prompt = (
+        "Extract the insurance claim details from this text. Dates must be "
+        "YYYY-MM-DD. incident_date is when the incident happened; report_date "
+        "is when it was reported to the insurer. amount_claimed must be a plain "
+        "number only, with no currency text and commas.\n\n" + state["raw_text"]
     )
-    return {"claim": claim}
+    return {"claim": structured_call(get_llm(), Claim, prompt)}
+
+
+def retrieve_node(state: ClaimState):
+    claim = state["claim"]
+    ctype = claim.claim_type.value
+    idx = get_index()
+    hits = idx.search(claim.description, claim_type=ctype, k=4)
+    rules = [c for c in idx.chunks
+             if c["claim_type"] == ctype and re.search(r"-[34]\.\d+$", c["clause_id"])]
+    merged = {c["clause_id"]: c for c in hits + rules}
+    return {"clauses": list(merged.values())}
 
 
 def decide_node(state: ClaimState):
     claim = state["claim"]
-    llm = get_llm(strong=True).with_structured_output(ClaimDecision)
-    decision = llm.invoke(
-        "You are an insurance claims adjuster. Decide approve, reject or "
-        "escalate for this claim. Escalate if unsure or the amount is large.\n\n"
-        + claim.model_dump_json()
+    days = (claim.report_date - claim.incident_date).days
+    valid = {c["clause_id"] for c in state["clauses"]}
+    clause_text = "\n".join(f"{c['clause_id']}: {c['text']}" for c in state["clauses"])
+    llm = get_llm(strong=True)
+    prompt = (
+        "You are an insurance claims adjuster. Decide approve, reject or escalate "
+        "using ONLY the policy clauses below. If a procedural rule (late reporting, "
+        "high amount, fraud indicators) applies, it decides the outcome. Cite only "
+        "the clause(s) that decide the outcome (for approvals, the coverage clause) "
+        "in policy_citations, and never leave it empty. Use claim_id "
+        f"{claim.claim_id}.\n\n"
+        f"POLICY CLAUSES:\n{clause_text}\n\n"
+        f"CLAIM:\n{claim.model_dump_json()}\n"
+        f"Days between incident and report: {days}"
     )
+    decision = structured_call(llm, ClaimDecision, prompt)
+    cites = [c for c in decision.policy_citations if c in valid]
+    if not cites:
+        retry_prompt = (
+            prompt + "\n\nYour previous answer had no valid citation. "
+            "policy_citations must contain clause IDs from this list: "
+            + ", ".join(sorted(valid))
+        )
+        decision = structured_call(llm, ClaimDecision, retry_prompt)
+        cites = [c for c in decision.policy_citations if c in valid]
+    decision.policy_citations = cites
     decision.claim_id = claim.claim_id
     return {"decision": decision}
 
@@ -34,8 +79,10 @@ def decide_node(state: ClaimState):
 def build_graph():
     g = StateGraph(ClaimState)
     g.add_node("extract", extract_node)
+    g.add_node("retrieve", retrieve_node)
     g.add_node("decide", decide_node)
     g.add_edge(START, "extract")
-    g.add_edge("extract", "decide")
+    g.add_edge("extract", "retrieve")
+    g.add_edge("retrieve", "decide")
     g.add_edge("decide", END)
     return g.compile()
