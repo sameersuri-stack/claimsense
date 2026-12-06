@@ -80,3 +80,7 @@ streamlit run ui_app.py
 
 - CI for guardrail tests, Docker image, audit log and tracing.
 - TensorRT-optimised model served as an agent tool through MCP.
+
+## Docker
+
+Build and run the API in a container: docker build -t claimsense . then docker run --rm -p 8000:8000 --env-file .env claimsense
